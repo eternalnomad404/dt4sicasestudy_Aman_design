@@ -137,7 +137,7 @@ export default function App() {
   };
 
   return (
-    <div className="relative min-h-screen bg-white">
+    <div className="relative min-h-screen bg-white overflow-x-hidden">
       {/* Progress Bar */}
       <motion.div 
         className="fixed top-0 left-0 right-0 h-1 bg-maroon z-50 origin-left" 
@@ -421,22 +421,24 @@ export default function App() {
             </section>
 
             {/* 4.4 IMPACT */}
-            <section id="impact" className="scroll-mt-24 bg-maroon text-white -mx-6 px-6 py-24 lg:-mx-24 lg:px-24">
-              <div className="max-w-4xl mx-auto text-center mb-20">
+            <section id="impact" className="scroll-mt-24">
+              <div className="bg-maroon text-white py-24 px-6 lg:px-24">
+                <div className="max-w-4xl mx-auto text-center mb-20">
                 <SectionHeading subtitle="Results Delivered">Impact</SectionHeading>
               </div>
-              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 text-center">
-                {[
-                  { value: "70M+", label: "Beneficiaries" },
-                  { value: "1,000", label: "ANMs Onboarded" },
-                  { value: "28", label: "States Covered" },
-                  { value: "98%", label: "User Satisfaction" }
-                ].map((stat, idx) => (
-                  <div key={idx} className="space-y-4">
-                    <div className="text-6xl font-serif font-bold">{stat.value}</div>
-                    <div className="text-white/60 uppercase tracking-widest text-xs font-bold">{stat.label}</div>
-                  </div>
-                ))}
+                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 text-center">
+                  {[
+                    { value: "70M+", label: "Beneficiaries" },
+                    { value: "1,000", label: "ANMs Onboarded" },
+                    { value: "28", label: "States Covered" },
+                    { value: "98%", label: "User Satisfaction" }
+                  ].map((stat, idx) => (
+                    <div key={idx} className="space-y-4">
+                      <div className="text-6xl font-serif font-bold">{stat.value}</div>
+                      <div className="text-white/60 uppercase tracking-widest text-xs font-bold">{stat.label}</div>
+                    </div>
+                  ))}
+                </div>
               </div>
             </section>
 
